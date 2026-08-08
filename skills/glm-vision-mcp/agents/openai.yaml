@@ -1,0 +1,4 @@
+interface:
+  display_name: "GLM 视觉理解 MCP"
+  short_description: "通过 MCP 工具调用免费视觉模型 glm-4.6v-flash，让 Codex 能理解本地图片、视频与文件。"
+  default_prompt: "帮我看看这张图片里有什么"
